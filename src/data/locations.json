@@ -1,0 +1,20 @@
+[
+  {
+    "city": "Melbourne",
+    "address": "Level 12, 180 Collins Street, Melbourne VIC 3000",
+    "phone": "(03) 9123 4567",
+    "email": "melbourne@tfalegal.com.au",
+    "hours": "Monday – Friday: 8:30 am – 5:30 pm",
+    "afterHours": "After-hours appointments available by arrangement",
+    "mapPlaceholder": true
+  },
+  {
+    "city": "Brisbane",
+    "address": "Level 8, 240 Queen Street, Brisbane QLD 4000",
+    "phone": "(07) 3456 7890",
+    "email": "brisbane@tfalegal.com.au",
+    "hours": "Monday – Friday: 8:30 am – 5:30 pm",
+    "afterHours": "After-hours appointments available by arrangement",
+    "mapPlaceholder": true
+  }
+]

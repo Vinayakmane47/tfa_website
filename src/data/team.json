@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Sarah Mitchell",
+    "role": "Principal Lawyer — Family Law",
+    "slug": "sarah-mitchell",
+    "credentials": "LLB (Hons), GDLP | Admitted in Victoria and Queensland",
+    "languages": ["English", "Mandarin"],
+    "specialInterests": ["Complex parenting disputes", "International family law", "Property settlements involving trusts"],
+    "bio": "Sarah leads our family law practice with over 15 years of experience in complex parenting and property matters. She is known for her calm, strategic approach and her ability to achieve outcomes that genuinely work for families. Sarah was instrumental in developing TFA Legal's integrated law and psychology model.",
+    "type": "lawyer"
+  },
+  {
+    "name": "James Okonkwo",
+    "role": "Senior Associate — Criminal Defence",
+    "slug": "james-okonkwo",
+    "credentials": "LLB, BCrim | Admitted in Victoria",
+    "languages": ["English", "Yoruba"],
+    "specialInterests": ["Indictable offences", "Bail applications", "Diversion and alternative sentencing"],
+    "bio": "James brings a strong background in criminal defence, having represented clients across the Magistrates' Court, County Court, and Supreme Court. He is a persuasive advocate who is committed to ensuring every client receives a fair hearing and the best possible outcome.",
+    "type": "lawyer"
+  },
+  {
+    "name": "Priya Sharma",
+    "role": "Senior Associate — Commercial & Disputes",
+    "slug": "priya-sharma",
+    "credentials": "LLB, BCom | Admitted in Queensland and Victoria",
+    "languages": ["English", "Hindi", "Punjabi"],
+    "specialInterests": ["Contract disputes", "Shareholder agreements", "Technology and IP"],
+    "bio": "Priya advises businesses on commercial matters, from contract negotiations to complex disputes. She has a particular focus on the technology and startup sector, and is valued for her practical, commercially-minded advice.",
+    "type": "lawyer"
+  },
+  {
+    "name": "Tom Brennan",
+    "role": "Associate — Employment & Compliance",
+    "slug": "tom-brennan",
+    "credentials": "LLB (Hons), BA | Admitted in Victoria",
+    "languages": ["English"],
+    "specialInterests": ["Unfair dismissal", "Workplace investigations", "Privacy and data protection"],
+    "bio": "Tom specialises in employment law and regulatory compliance, helping businesses navigate their workplace obligations. He is experienced in Fair Work Commission proceedings and workplace investigations, and brings a calm, methodical approach to complex employment disputes.",
+    "type": "lawyer"
+  },
+  {
+    "name": "Dr. Amara Chen",
+    "role": "Clinical Psychologist — Wellbeing Lead",
+    "slug": "amara-chen",
+    "credentials": "DPsych (Clinical), MAPS | Registered Psychologist",
+    "languages": ["English", "Cantonese"],
+    "specialInterests": ["Trauma-informed care", "Family violence recovery", "Stress management during litigation"],
+    "bio": "Dr. Chen leads TFA Legal's wellbeing program, providing trauma-informed psychological support to clients navigating legal matters. With over 12 years of clinical experience, she helps clients manage the emotional impact of legal proceedings while maintaining clear decision-making.",
+    "type": "wellbeing"
+  },
+  {
+    "name": "Daniel Kovacs",
+    "role": "Counsellor — Client Wellbeing",
+    "slug": "daniel-kovacs",
+    "credentials": "MCouns, ACA (Level 3) | Registered Counsellor",
+    "languages": ["English", "Hungarian"],
+    "specialInterests": ["Grief and loss", "Separation adjustment", "Anxiety management"],
+    "bio": "Daniel provides counselling support to clients dealing with the stress and emotional challenges that often accompany legal matters. His approach is practical, empathetic, and focused on building resilience. He works closely with TFA Legal's lawyers to ensure a coordinated support experience.",
+    "type": "wellbeing"
+  },
+  {
+    "name": "Mei Lin Tan",
+    "role": "Client Care Coordinator",
+    "slug": "mei-lin-tan",
+    "credentials": "BHSc, Cert IV Legal Services",
+    "languages": ["English", "Mandarin", "Malay"],
+    "specialInterests": ["Client experience", "Intake and triage", "Support service coordination"],
+    "bio": "Mei Lin is the first point of contact for many clients at TFA Legal. She manages intake, coordinates appointments, and ensures every client feels heard and supported from the very first interaction. Her background in health sciences brings a compassionate, person-centred approach to client care.",
+    "type": "coordinator"
+  }
+]

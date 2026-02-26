@@ -1,0 +1,32 @@
+[
+  {
+    "quote": "TFA Legal helped me through the most difficult period of my life. Having a psychologist available alongside my lawyer meant I could actually think clearly during my family law matter. I felt genuinely supported.",
+    "name": "Client A",
+    "context": "Family law — parenting matter",
+    "location": "Melbourne"
+  },
+  {
+    "quote": "The team was professional, responsive, and genuinely caring. They explained every step of the criminal process and made sure I understood my options. The outcome was far better than I expected.",
+    "name": "Client B",
+    "context": "Criminal defence — Magistrates' Court",
+    "location": "Brisbane"
+  },
+  {
+    "quote": "As a small business owner, I needed contracts I could actually understand and rely on. Priya and the team delivered a complete suite of templates that I still use every week. Excellent value.",
+    "name": "Client C",
+    "context": "Commercial contracts — technology business",
+    "location": "Melbourne"
+  },
+  {
+    "quote": "I was terrified about the intervention order process, but TFA Legal made it manageable. The safety-first approach and the counselling support made all the difference. I finally feel safe.",
+    "name": "Client D",
+    "context": "Family violence — intervention order",
+    "location": "Melbourne"
+  },
+  {
+    "quote": "We engaged TFA Legal for a compliance audit and were impressed by the thoroughness of their work. The recommendations were practical, prioritised, and clearly explained. We've since retained them for ongoing advisory.",
+    "name": "Client E",
+    "context": "Compliance audit — healthcare business",
+    "location": "Brisbane"
+  }
+]

@@ -1,0 +1,332 @@
+{
+  "consumer": [
+    {
+      "slug": "family-law",
+      "title": "Family & Parenting",
+      "shortTitle": "Family Law",
+      "description": "Separation, divorce, parenting arrangements, property settlements, and child support matters — with integrated wellbeing support.",
+      "icon": "Heart",
+      "heroDescription": "Navigating family law matters is rarely just a legal exercise. It often involves grief, uncertainty, and concerns about your children's wellbeing. At TFA Legal, we bring together experienced family lawyers and qualified psychologists to support you through separation, divorce, parenting disputes, and property settlements — so you can make clear decisions during one of the most difficult periods of your life.",
+      "whoThisHelps": [
+        "Parents negotiating custody or parenting arrangements after separation",
+        "Individuals going through divorce who need property settlement guidance",
+        "People seeking consent orders or parenting plans",
+        "Those dealing with relocation disputes or international family law matters",
+        "Grandparents or other family members seeking contact with children",
+        "Individuals needing urgent family law orders"
+      ],
+      "first7Days": [
+        { "day": "Day 1", "action": "Confidential intake — we listen, assess urgency, and identify immediate needs (legal and emotional)." },
+        { "day": "Day 2–3", "action": "Your lawyer reviews your situation and prepares an initial strategy. If wellbeing support is needed, we schedule a session with our psychology team." },
+        { "day": "Day 4–5", "action": "We gather key documents, identify gaps, and begin preparing your matter (applications, correspondence, or negotiation outlines)." },
+        { "day": "Day 6–7", "action": "You receive a clear action plan: what we'll do, expected timelines, costs, and your next steps." }
+      ],
+      "documentsChecklist": [
+        "Marriage certificate or proof of de facto relationship",
+        "Financial disclosure documents (bank statements, superannuation, tax returns)",
+        "Existing court orders or parenting plans",
+        "Any relevant correspondence with your former partner",
+        "Evidence of property ownership or debts",
+        "Children's school and medical records (if relevant to parenting matters)",
+        "Any family dispute resolution certificates"
+      ],
+      "faqs": [
+        { "q": "Do I need to go to court for a family law matter?", "a": "Not always. Many family law matters are resolved through negotiation, mediation, or consent orders without a court hearing. We always explore non-court options first, but we are fully prepared to represent you in court if that becomes necessary." },
+        { "q": "How long does a family law matter usually take?", "a": "Timelines vary significantly depending on the complexity and whether both parties can reach agreement. A straightforward consent order may take a few months, while contested matters can take 12–18 months or longer. We'll give you realistic timeframes at the outset." },
+        { "q": "What is the difference between a parenting plan and a court order?", "a": "A parenting plan is a written agreement between parents about arrangements for children. It is not legally enforceable. A court order (including consent orders) is legally binding and enforceable by the court." },
+        { "q": "How is property divided after separation?", "a": "Property division involves identifying the asset pool, assessing contributions (financial and non-financial), and considering future needs. The court aims for a just and equitable outcome. There is no automatic 50/50 split." },
+        { "q": "Can I get legal aid for family law?", "a": "Legal aid may be available depending on your financial circumstances and the nature of your matter. We can help you assess eligibility and explore funding options." },
+        { "q": "What if my ex won't cooperate?", "a": "If negotiation is not possible, we can apply for court orders. In urgent cases — such as where children are at risk — we can seek interim orders quickly." },
+        { "q": "How does the psychology support work alongside my legal case?", "a": "Our wellbeing team provides support to help you manage stress, communicate effectively, and make clear decisions. This is separate from your legal advice — your lawyer and psychologist work collaboratively but maintain professional boundaries." },
+        { "q": "What are the costs for family law services?", "a": "Costs depend on the complexity and duration of your matter. We offer a complimentary initial consultation and provide transparent fee estimates. Some services are available as fixed-fee packages." },
+        { "q": "I'm worried about my children's safety. What can you do?", "a": "If your children are at immediate risk, we can seek urgent court orders (such as recovery orders or injunctions) on short notice. We also work with support services to ensure safety planning is in place." },
+        { "q": "Can I change existing court orders?", "a": "Yes, if there has been a significant change in circumstances since the original orders were made, you may apply to the court for a variation. We can assess whether your situation meets the threshold for change." }
+      ]
+    },
+    {
+      "slug": "family-violence",
+      "title": "Family Violence & Protection Orders",
+      "shortTitle": "Family Violence",
+      "description": "Intervention orders, safety planning, and legal protection — delivered with trauma-informed care and psychology support.",
+      "icon": "Shield",
+      "heroDescription": "If you are experiencing family violence, your safety is the priority. TFA Legal provides urgent legal support for intervention orders and protection applications, combined with trauma-informed psychology support. We understand the courage it takes to seek help, and we are here to guide you through every step — safely and confidentially.",
+      "safetyNote": "If you are in immediate danger, call 000. For 24/7 family violence support, call 1800RESPECT (1800 737 732). If you need to exit this page quickly, press Ctrl+W or use the quick-exit button.",
+      "whoThisHelps": [
+        "People experiencing physical, emotional, financial, or psychological abuse from a partner or family member",
+        "Parents concerned about the safety of their children",
+        "Individuals who need an intervention order (IVO) or family violence order",
+        "People who have been served with an intervention order and need legal advice",
+        "Those who need support navigating the family law system after violence",
+        "People needing help with safety planning and support referrals"
+      ],
+      "first7Days": [
+        { "day": "Day 1", "action": "Confidential and safe intake — we assess your immediate safety needs and can arrange urgent legal protection if required." },
+        { "day": "Day 2–3", "action": "We prepare your intervention order application or response. Our wellbeing team is available for immediate support." },
+        { "day": "Day 4–5", "action": "We coordinate with police, courts, and support services. We keep you informed at every step through your preferred safe contact method." },
+        { "day": "Day 6–7", "action": "Your matter is progressing. We provide a clear plan for what happens next, including any court dates and ongoing safety measures." }
+      ],
+      "documentsChecklist": [
+        "Any existing intervention orders or court orders",
+        "Police reports or incident numbers",
+        "Medical records documenting injuries",
+        "Photos, screenshots, or recordings of incidents (if safe to collect)",
+        "Text messages, emails, or social media evidence",
+        "Records of threats or stalking behaviour",
+        "Contact details for support services you are connected with"
+      ],
+      "faqs": [
+        { "q": "What is an intervention order?", "a": "An intervention order (IVO) is a court order that restricts the behaviour of a person who has committed family violence or threatened your safety. It can include conditions such as no contact, exclusion from a shared home, and other protective measures." },
+        { "q": "How quickly can I get an intervention order?", "a": "In urgent situations, police can issue a safety notice immediately, and the court can grant an interim intervention order within days. We can help you seek urgent protection as quickly as possible." },
+        { "q": "Will I have to go to court?", "a": "Not always. If the other party consents to the order, it may be resolved without a contested hearing. If the order is contested, we will prepare you thoroughly and represent you in court." },
+        { "q": "I've been served with an intervention order. What do I do?", "a": "It's important to get legal advice promptly. You have the right to seek legal representation and respond to the application. We can advise you on your options and represent you at the hearing." },
+        { "q": "Is everything I tell you confidential?", "a": "Yes. All communications with your lawyer are protected by legal professional privilege. Our wellbeing team also maintains strict confidentiality, with limited exceptions required by law (such as mandatory reporting obligations)." },
+        { "q": "Can you help with family law matters related to violence?", "a": "Absolutely. We handle both the protective order process and related family law matters (parenting, property) together, ensuring a coordinated approach that prioritises your safety." },
+        { "q": "What if I can't afford a lawyer?", "a": "We offer a complimentary initial consultation and can discuss fee options. Legal aid may be available for family violence matters, and we can help you apply." },
+        { "q": "How does the psychology support help?", "a": "Our trauma-informed psychologists can help you manage the emotional impact of violence, build coping strategies, and prepare for court proceedings. This support is entirely voluntary and confidential." },
+        { "q": "What is a safe contact method?", "a": "We will ask you how and when it is safe for us to contact you. This may include using a specific phone number, email, or communication app, and contacting you only at certain times." },
+        { "q": "Can I bring a support person to meetings?", "a": "Yes. You are welcome to bring a trusted friend, family member, or support worker to any meeting with us." }
+      ]
+    },
+    {
+      "slug": "criminal-law",
+      "title": "Criminal Defence",
+      "shortTitle": "Criminal Law",
+      "description": "Representation for charges, bail applications, and court appearances — with support for the stress that comes with criminal proceedings.",
+      "icon": "Scale",
+      "heroDescription": "Being charged with a criminal offence is one of the most stressful experiences anyone can face. The uncertainty, the stigma, and the potential consequences can be overwhelming. At TFA Legal, we provide strong, strategic criminal defence while also addressing the psychological toll of criminal proceedings. Our integrated approach helps you stay focused, make informed decisions, and present your best case.",
+      "whoThisHelps": [
+        "Individuals charged with summary or indictable offences",
+        "People needing bail applications or variations",
+        "Those facing driving offences, drug charges, or assault charges",
+        "Individuals navigating the Magistrates' Court, County Court, or Supreme Court",
+        "People seeking diversion programs or alternative sentencing options",
+        "Those needing urgent after-hours legal representation"
+      ],
+      "first7Days": [
+        { "day": "Day 1", "action": "Urgent intake — we assess your charges, court dates, and bail status. If you're in custody, we can arrange representation quickly." },
+        { "day": "Day 2–3", "action": "We obtain the police brief and prosecution materials, and begin reviewing the evidence against you." },
+        { "day": "Day 4–5", "action": "Your lawyer develops a defence strategy. If wellbeing support would help, our psychology team is available." },
+        { "day": "Day 6–7", "action": "You receive a clear case plan: the charges, possible outcomes, defence strategy, and next steps." }
+      ],
+      "documentsChecklist": [
+        "Charge sheets or summons documents",
+        "Bail conditions (if applicable)",
+        "Any correspondence from police or prosecution",
+        "Witness statements or CCTV footage (if available)",
+        "Character references",
+        "Employment or education records",
+        "Medical or psychological reports (if relevant)",
+        "Previous court orders or criminal history (if known)"
+      ],
+      "faqs": [
+        { "q": "What should I do if I've been charged with an offence?", "a": "Contact a lawyer as soon as possible. Do not make statements to police without legal advice. We can advise you on your rights and the best course of action." },
+        { "q": "Can you help with bail applications?", "a": "Yes. We regularly handle bail applications and can represent you in court to seek bail or vary bail conditions." },
+        { "q": "What is the difference between summary and indictable offences?", "a": "Summary offences are less serious matters heard in the Magistrates' Court. Indictable offences are more serious and may be heard in the County Court or Supreme Court. Some indictable offences can be heard summarily." },
+        { "q": "What happens at a first court appearance?", "a": "At your first appearance, the court will usually adjourn the matter to allow time for your lawyer to review the evidence. We will be there to represent you and explain each step." },
+        { "q": "Can I avoid a criminal record?", "a": "In some cases, diversionary programs, good behaviour bonds, or other sentencing options may result in no conviction being recorded. We will explore all available options for your situation." },
+        { "q": "How much does criminal defence cost?", "a": "Costs depend on the nature and complexity of the charges. We offer a complimentary initial consultation and provide clear fee estimates. Legal aid may be available for some matters." },
+        { "q": "What if I'm not guilty?", "a": "If you wish to plead not guilty, we will build a robust defence, challenge the prosecution's evidence, and represent you at trial. We are experienced trial advocates." },
+        { "q": "How does the psychology support help with criminal matters?", "a": "Criminal proceedings can cause significant anxiety and stress. Our wellbeing team helps you manage these pressures, which can also support your ability to participate effectively in your defence." },
+        { "q": "Can you represent me for traffic or driving offences?", "a": "Yes. We handle all driving offences including drink driving, dangerous driving, unlicensed driving, and licence suspension matters." },
+        { "q": "What is a diversion program?", "a": "Diversion allows eligible individuals to avoid a criminal record by completing certain conditions (such as an apology, counselling, or community service). We can assess whether you may be eligible." }
+      ]
+    },
+    {
+      "slug": "wills-estates",
+      "title": "Wills & Estates",
+      "shortTitle": "Wills & Estates",
+      "description": "Wills, powers of attorney, estate planning, and probate — ensuring your wishes are clear, legally sound, and family-aware.",
+      "icon": "FileText",
+      "heroDescription": "Planning for the future — and dealing with the loss of a loved one — are deeply personal matters. At TFA Legal, we help you create wills, powers of attorney, and estate plans that reflect your true wishes, while also supporting you through probate, estate administration, and disputes. Our integrated wellbeing support is available for those navigating grief or family conflict during the estate process.",
+      "whoThisHelps": [
+        "Individuals who need a will or want to update an existing will",
+        "People setting up powers of attorney or guardianship arrangements",
+        "Executors or administrators managing a deceased estate",
+        "Beneficiaries with concerns about how an estate is being managed",
+        "Families dealing with contested wills or estate disputes",
+        "People planning for incapacity or aged care needs"
+      ],
+      "first7Days": [
+        { "day": "Day 1", "action": "Initial consultation — we understand your family situation, assets, and wishes. For estate administration, we assess the immediate requirements." },
+        { "day": "Day 2–3", "action": "We begin drafting your will or preparing probate documents. We identify any complex issues (trusts, blended families, business assets)." },
+        { "day": "Day 4–5", "action": "You receive a draft for review. We walk through every clause so you understand exactly what your documents say." },
+        { "day": "Day 6–7", "action": "Final documents are prepared for execution. For estate matters, we outline the administration timeline and next steps." }
+      ],
+      "documentsChecklist": [
+        "Existing will (if any)",
+        "Details of assets and liabilities (property, bank accounts, investments, superannuation)",
+        "Names and contact details of beneficiaries",
+        "Details of any trusts or business interests",
+        "Existing powers of attorney",
+        "Death certificate (for estate administration)",
+        "Grant of probate or letters of administration (if obtained)",
+        "Any family provision claims or correspondence"
+      ],
+      "faqs": [
+        { "q": "Why do I need a will?", "a": "Without a valid will, your assets may be distributed according to intestacy laws, which may not reflect your wishes. A will gives you control over who receives your assets and who manages your estate." },
+        { "q": "What is a power of attorney?", "a": "A power of attorney is a legal document that allows a trusted person to make decisions on your behalf if you become unable to do so. This can cover financial decisions, medical treatment, or lifestyle choices." },
+        { "q": "What happens if someone dies without a will?", "a": "If a person dies intestate (without a will), their estate is distributed according to a statutory formula. This may not match what the person would have wanted, and the process can be more complex and costly." },
+        { "q": "Can I contest a will?", "a": "In certain circumstances, you may be able to make a family provision claim if you believe the will does not adequately provide for you. Strict time limits apply, so prompt legal advice is important." },
+        { "q": "What is probate?", "a": "Probate is the legal process of validating a will and authorising the executor to administer the estate. It involves applying to the court and managing the distribution of assets." },
+        { "q": "How much does a will cost?", "a": "Simple wills can often be prepared as a fixed-fee service. More complex estate planning (trusts, business succession) may require tailored pricing. We provide transparent quotes at the outset." },
+        { "q": "Can you help with self-managed super fund estate planning?", "a": "Yes. We can advise on superannuation death benefit nominations and how your SMSF interacts with your broader estate plan." },
+        { "q": "What if there is a dispute between beneficiaries?", "a": "We can assist with estate disputes through negotiation, mediation, or litigation. Our wellbeing support is also available to help manage the emotional impact of family disputes during estate proceedings." }
+      ]
+    }
+  ],
+  "business": [
+    {
+      "slug": "commercial-contracts",
+      "title": "Commercial & Contracts",
+      "shortTitle": "Contracts",
+      "description": "Contract drafting, review, negotiation, and commercial agreements — protecting your business interests with precision.",
+      "icon": "FileCheck",
+      "commonProblems": [
+        "Contracts that don't adequately protect your interests",
+        "Unclear terms leading to disputes with suppliers or customers",
+        "Non-compete and restraint clauses that may not be enforceable",
+        "Intellectual property ownership not properly documented",
+        "Service agreements that expose you to unnecessary liability",
+        "Partnership or shareholder agreements that are outdated or missing"
+      ],
+      "deliverables": [
+        "Fully drafted or redlined contracts ready for execution",
+        "Risk assessment memo identifying key issues and recommendations",
+        "Negotiation support — we communicate directly with the other party's lawyers",
+        "Template agreements tailored to your business operations",
+        "Plain-English summary of complex contract terms"
+      ],
+      "engagementOptions": [
+        { "name": "Contract Review", "description": "Review and redline of a single contract with risk memo", "type": "Fixed scope" },
+        { "name": "Contract Drafting", "description": "Custom drafting of a commercial agreement from scratch", "type": "Fixed scope" },
+        { "name": "Negotiation Support", "description": "Lawyer-led negotiation with the other party over an agreed period", "type": "Hourly / capped" },
+        { "name": "Template Package", "description": "Suite of template agreements for your business (e.g., service, supply, NDA, contractor)", "type": "Fixed scope" }
+      ],
+      "faqs": [
+        { "q": "How long does a contract review take?", "a": "For standard commercial contracts, we typically provide a review and risk memo within 3–5 business days. Urgent reviews can be arranged." },
+        { "q": "Can you draft contracts from scratch?", "a": "Yes. We draft all types of commercial agreements tailored to your specific business needs, industry, and risk profile." },
+        { "q": "What does a 'redline' involve?", "a": "A redline is a marked-up version of a contract showing our suggested changes, deletions, and additions, along with explanatory comments." },
+        { "q": "Do you handle international contracts?", "a": "We can advise on contracts with international elements, including governing law clauses, jurisdiction, and cross-border enforcement considerations." },
+        { "q": "How much does a contract review cost?", "a": "Our fixed-scope contract review packages start from a set fee depending on the contract's length and complexity. We provide a quote before starting." },
+        { "q": "Can you help with franchise agreements?", "a": "Yes. We have experience with franchise agreements, disclosure documents, and compliance with the Franchising Code of Conduct." },
+        { "q": "What if the other party won't accept our terms?", "a": "We can help you assess which terms are critical and which can be negotiated. We provide strategic advice on trade-offs and alternatives." },
+        { "q": "Do you offer ongoing contract support?", "a": "Yes. Many business clients engage us on a retainer basis for ongoing contract review and commercial advice as matters arise." }
+      ]
+    },
+    {
+      "slug": "employment",
+      "title": "Employment & Workplace",
+      "shortTitle": "Employment",
+      "description": "Employment contracts, workplace policies, unfair dismissal, and compliance — helping businesses manage their people obligations.",
+      "icon": "Users",
+      "commonProblems": [
+        "Employment contracts that don't comply with the Fair Work Act",
+        "Unfair dismissal or adverse action claims from former employees",
+        "Workplace bullying or harassment complaints",
+        "Confusion about contractor vs employee classification",
+        "Redundancy processes that expose the business to legal risk",
+        "Inadequate workplace policies and procedures"
+      ],
+      "deliverables": [
+        "Compliant employment contracts and contractor agreements",
+        "Workplace policy suite (code of conduct, bullying, WHS, leave, social media)",
+        "Unfair dismissal response and representation at Fair Work Commission",
+        "Redundancy process guidance and documentation",
+        "Legal advice memo on specific employment questions"
+      ],
+      "engagementOptions": [
+        { "name": "Employment Contract Suite", "description": "Drafting or review of employment contracts for your team", "type": "Fixed scope" },
+        { "name": "Policy Package", "description": "Complete workplace policy suite tailored to your business", "type": "Fixed scope" },
+        { "name": "Dismissal / Claim Response", "description": "Representation for unfair dismissal or workplace claims", "type": "Hourly / capped" },
+        { "name": "Compliance Audit", "description": "Review of your employment practices against Fair Work requirements", "type": "Fixed scope" }
+      ],
+      "faqs": [
+        { "q": "What are my obligations as an employer under the Fair Work Act?", "a": "Employers must comply with the National Employment Standards, applicable modern awards, and general protections. We can help you understand and meet these obligations." },
+        { "q": "What is unfair dismissal?", "a": "Unfair dismissal occurs when an employee is dismissed in a manner that is harsh, unjust, or unreasonable. Employees may lodge a claim with the Fair Work Commission within 21 days of dismissal." },
+        { "q": "How do I properly classify contractors?", "a": "The distinction between an employee and a contractor depends on the nature of the relationship, not just the contract label. We can review your arrangements and advise on compliance." },
+        { "q": "Do I need workplace policies?", "a": "While not all policies are legally required, having clear policies reduces risk and demonstrates good faith in the event of a dispute. We recommend a core suite for all businesses with employees." },
+        { "q": "Can you represent my business at the Fair Work Commission?", "a": "Yes. We regularly represent employers at conciliation conferences and hearings before the Fair Work Commission." },
+        { "q": "What should I do if an employee makes a bullying complaint?", "a": "Take the complaint seriously, follow your internal policy, and seek legal advice before taking action. We can guide you through a fair and compliant investigation process." },
+        { "q": "How much do employment law services cost?", "a": "Costs depend on the service. Contract and policy packages are typically fixed-fee. Dispute representation is usually billed on an hourly or capped basis." },
+        { "q": "Can you help with executive employment agreements?", "a": "Yes. We draft and negotiate executive employment agreements, including restraint clauses, incentive arrangements, and termination provisions." }
+      ]
+    },
+    {
+      "slug": "disputes",
+      "title": "Disputes & Litigation",
+      "shortTitle": "Disputes",
+      "description": "Commercial disputes, debt recovery, mediation, and litigation — resolving conflicts efficiently and strategically.",
+      "icon": "Gavel",
+      "commonProblems": [
+        "Outstanding debts that are affecting cash flow",
+        "Contract breaches by business partners or suppliers",
+        "Partnership or shareholder disputes",
+        "Misleading or deceptive conduct claims",
+        "Property or lease disputes",
+        "Intellectual property infringement"
+      ],
+      "deliverables": [
+        "Letter of demand and pre-litigation correspondence",
+        "Mediation preparation and representation",
+        "Court filings (statements of claim, defences, applications)",
+        "Settlement negotiation and agreement drafting",
+        "Enforcement of judgments and orders"
+      ],
+      "engagementOptions": [
+        { "name": "Demand & Recovery", "description": "Letter of demand and follow-up for debt recovery", "type": "Fixed scope" },
+        { "name": "Dispute Assessment", "description": "Strategic assessment of your dispute with advice on options", "type": "Fixed scope" },
+        { "name": "Mediation Support", "description": "Preparation and representation at mediation", "type": "Fixed scope" },
+        { "name": "Litigation", "description": "Full representation in court proceedings", "type": "Hourly / capped" }
+      ],
+      "faqs": [
+        { "q": "Should I try to resolve a dispute before going to court?", "a": "In most cases, yes. Courts generally expect parties to have attempted resolution before commencing proceedings. We can help you negotiate or mediate first, which is often faster and less expensive." },
+        { "q": "How long does litigation take?", "a": "Timelines vary depending on the court, the complexity of the matter, and whether the other party cooperates. Simple matters may resolve in months; complex litigation can take one to two years or more." },
+        { "q": "What is a letter of demand?", "a": "A formal letter setting out your claim and requesting payment or action within a specified timeframe. It is often the first step in resolving a dispute and can prompt a resolution without court proceedings." },
+        { "q": "Can I recover my legal costs?", "a": "In many cases, the successful party can recover a portion of their legal costs from the other party. However, this is not guaranteed and depends on the court's discretion." },
+        { "q": "What is mediation?", "a": "Mediation is a structured negotiation process where an independent mediator helps the parties reach an agreement. It is confidential and often more efficient than going to court." },
+        { "q": "What if someone owes my business money?", "a": "We can send a letter of demand, commence debt recovery proceedings, and if necessary, enforce a judgment through asset seizure or garnishment of wages." },
+        { "q": "How much does dispute resolution cost?", "a": "Costs depend on the nature of the dispute. Demand letters and assessments are typically fixed-fee. Mediation and litigation costs vary based on complexity." },
+        { "q": "Can you help with disputes in VCAT or QCAT?", "a": "Yes. We represent businesses in tribunal proceedings including VCAT (Victoria) and QCAT (Queensland), which handle a wide range of commercial and civil disputes." }
+      ]
+    },
+    {
+      "slug": "compliance",
+      "title": "Compliance & Risk",
+      "shortTitle": "Compliance",
+      "description": "Regulatory compliance, risk management, privacy obligations, and governance — helping businesses stay ahead of their obligations.",
+      "icon": "ShieldCheck",
+      "commonProblems": [
+        "Uncertainty about privacy and data protection obligations",
+        "Industry-specific regulatory requirements that are unclear",
+        "Corporate governance gaps in board processes or documentation",
+        "Risk of non-compliance penalties from regulators",
+        "Need for updated terms and conditions for digital products or services",
+        "Whistleblower and modern slavery reporting obligations"
+      ],
+      "deliverables": [
+        "Compliance audit report with prioritised recommendations",
+        "Privacy policy and data handling procedures",
+        "Corporate governance documents (constitutions, board charters, policies)",
+        "Terms and conditions for websites and digital platforms",
+        "Risk register and management framework",
+        "Regulatory response and correspondence with authorities"
+      ],
+      "engagementOptions": [
+        { "name": "Compliance Audit", "description": "Assessment of your business against applicable regulatory requirements", "type": "Fixed scope" },
+        { "name": "Privacy Package", "description": "Privacy policy, data handling procedures, and breach response plan", "type": "Fixed scope" },
+        { "name": "Governance Suite", "description": "Corporate governance documents tailored to your structure", "type": "Fixed scope" },
+        { "name": "Ongoing Advisory", "description": "Retainer-based access to compliance and risk advice", "type": "Monthly retainer" }
+      ],
+      "faqs": [
+        { "q": "Does the Privacy Act apply to my business?", "a": "The Australian Privacy Act applies to organisations with an annual turnover of more than $3 million, as well as certain other organisations regardless of turnover (such as health service providers). We can assess whether your business is covered." },
+        { "q": "What is a compliance audit?", "a": "A compliance audit is a systematic review of your business practices against applicable legal and regulatory requirements. We identify gaps and provide prioritised recommendations." },
+        { "q": "Do I need terms and conditions for my website?", "a": "If you operate a website that collects data, sells products or services, or provides information, you should have terms and conditions and a privacy policy. These protect your business and inform your users." },
+        { "q": "What are the penalties for non-compliance?", "a": "Penalties vary by regulation but can be significant. For example, serious privacy breaches can result in penalties of up to $50 million or more for organisations." },
+        { "q": "How often should I review my compliance?", "a": "We recommend an annual compliance review, with additional reviews when there are changes to your business operations, structure, or applicable regulations." },
+        { "q": "Can you help with industry-specific regulation?", "a": "Yes. We advise businesses across a range of industries including financial services, healthcare, technology, construction, and professional services." },
+        { "q": "What is a data breach response plan?", "a": "A data breach response plan outlines the steps your business will take if personal information is compromised. It is a requirement under the Notifiable Data Breaches scheme for covered entities." },
+        { "q": "Do I need a whistleblower policy?", "a": "Public companies, large proprietary companies, and certain other entities are required to have a whistleblower policy under the Corporations Act. Even if not legally required, it is increasingly considered best practice." }
+      ]
+    }
+  ]
+}
