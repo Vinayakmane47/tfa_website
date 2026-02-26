@@ -8,11 +8,11 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Clock, User } from "lucide-react";
 import articles from "@/data/articles.json";
 
-const categories = ["All", "Consumer", "Business", "Wellbeing", "AI"] as const;
+const categories = ["All", "Individual", "Business", "Wellbeing", "AI"] as const;
 
 function getCategoryColor(category: string) {
   switch (category) {
-    case "Consumer":
+    case "Individual":
       return "var(--color-tfa-blue)";
     case "Business":
       return "var(--color-tfa-sage)";

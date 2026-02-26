@@ -17,7 +17,7 @@ import {
 export const metadata: Metadata = {
   title: "Fees & Pricing",
   description:
-    "Transparent legal fees and pricing at TFA Legal. Complimentary consultations, fixed-fee packages, and clear billing for consumer and business legal services.",
+    "Transparent legal fees and pricing at TFA Legal. Complimentary consultations, fixed-fee packages, and clear billing for individual, family, and business legal services.",
 };
 
 const consumerPackages = [
@@ -121,10 +121,10 @@ export default function FeesPage() {
         <div className="container-wide section-padding">
           <div className="flex items-center gap-3 mb-8">
             <FileText className="w-6 h-6" style={{ color: "var(--color-tfa-sage)" }} />
-            <h2 className="text-2xl md:text-3xl font-bold">Consumer fixed-fee packages</h2>
+            <h2 className="text-2xl md:text-3xl font-bold">Individual & family fixed-fee packages</h2>
           </div>
           <p className="text-muted-foreground mb-8 max-w-2xl">
-            We offer fixed-fee packages for common consumer legal services. These give you cost certainty
+            We offer fixed-fee packages for common individual and family legal services. These give you cost certainty
             from the outset. Fees are indicative and may vary based on complexity.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -231,7 +231,7 @@ export default function FeesPage() {
               <div>
                 <h3 className="font-semibold mb-1">Legal aid</h3>
                 <p className="text-sm text-muted-foreground">
-                  Legal aid may be available for certain consumer matters depending on your financial
+                  Legal aid may be available for certain individual matters depending on your financial
                   circumstances and the nature of your matter. We can help you assess eligibility.
                 </p>
               </div>

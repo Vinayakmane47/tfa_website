@@ -50,7 +50,7 @@ export default function ContactPage() {
     "Family Violence",
     "Criminal Defence",
     "Wills & Estates",
-    "Other (Consumer)",
+    "Other (Individual)",
   ];
 
   const businessCategories = [

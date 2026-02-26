@@ -81,7 +81,7 @@ export default function ConsumerHub() {
       {/* Services Grid */}
       <section className="py-16 md:py-20">
         <div className="container-wide section-padding">
-          <h2 className="text-2xl md:text-3xl font-bold mb-10">Our consumer legal services</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-10">Our individual & family legal services</h2>
           <div className="grid sm:grid-cols-2 gap-6">
             {services.map((service) => (
               <Link key={service.slug} href={`/consumer/${service.slug}`}>
@@ -117,7 +117,7 @@ export default function ConsumerHub() {
             </div>
             <h2 className="text-2xl md:text-3xl font-bold mb-4">The wellbeing difference</h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              Every consumer client at TFA Legal has access to our integrated psychology and counselling
+              Every individual and family client at TFA Legal has access to our integrated psychology and counselling
               support. This is not generic wellness advice. Our qualified psychologists work alongside your
               lawyer to help you manage stress, communicate effectively, and make clear decisions
               throughout your legal matter.

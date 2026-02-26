@@ -65,7 +65,7 @@ export function ConsumerServicePage({
         <div className="container-wide section-padding">
           <div className="max-w-3xl">
             <Badge className="mb-4 bg-[var(--color-tfa-sage-light)] text-[var(--color-tfa-navy)] border-0">
-              Individuals &amp; Families
+              Individual &amp; Family
             </Badge>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">{title}</h1>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">{heroDescription}</p>

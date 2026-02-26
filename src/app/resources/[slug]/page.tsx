@@ -9,7 +9,7 @@ import articles from "@/data/articles.json";
 
 function getCategoryColor(category: string) {
   switch (category) {
-    case "Consumer":
+    case "Individual":
       return "var(--color-tfa-blue)";
     case "Business":
       return "var(--color-tfa-sage)";
